@@ -1,0 +1,6 @@
+3740c0396e659b5a648967f99560fcfdb09c907a2c8a867c9cf8758a6bfd8266  TabLite-0.13.0-beta.1-arm64-mac.zip
+44361c645c13ffc17f5f2e7d94fe4dbbe9456751072bdd06e13594a948edcdc8  TabLite-0.13.0-beta.1-arm64-mac.zip.blockmap
+1699da390d97751eadc09e4ff2d7dca26c2e64362adc5c17eb76318deafddf54  TabLite-0.13.0-beta.1-arm64.dmg
+8d325832a37a349c2a1690f91b626077bb963d9ec7089be2ac3426b96be51497  TabLite-0.13.0-beta.1-arm64.dmg.blockmap
+4e3c21db1fbb7cbc8cd195a4ef74a3089187ccee09c325c16ffcd9f9208fc82b  beta-mac.yml
+2f0190062dcd94b40a55823e2a90eebfc2219723e1979fad3adb8e7ee9098445  TabLite-0.13.0-beta.1-corresponding-source.tar.gz
